@@ -11,7 +11,7 @@ set pastetoggle=<F2>
 set clipboard=unnamed
 
 " Rebind <Leader> key
-let mapleader = ","
+let mapleader = ";"
 
 " Quicksave command
 noremap <C-Z> :update<CR>
